@@ -11,6 +11,12 @@
         <item name="colorAccent">@color/white</item>
     </style>
 
+    <style name="WhiteButtonThemepushed" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">@color/buttonpointed</item>
+        <item name="colorPrimaryDark">@color/buttonpointed</item>
+        <item name="colorAccent">@color/buttonpointed</item>
+    </style>
+
     <style name="Theme.Practica12PavlenkoPavla" parent="Base.Theme.Practica12PavlenkoPavla" />
 </resources>
 

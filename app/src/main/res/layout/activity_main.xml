@@ -6,87 +6,42 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/backgroundblue"
+    android:paddingHorizontal="16dp"
     tools:context=".MainActivity"
     tools:ignore="ExtraText">
 
     <Button
-        android:id="@+id/button5"
-        android:layout_width="385dp"
-        android:layout_height="66dp"
-        android:background="@drawable/rectangle_button"
-        android:text="1583 steps"
-        android:textColor="@color/idontknowhat"
-        android:textColorLink="@color/white"
-        android:textSize="25sp"
-        android:theme="@style/WhiteButtonTheme"
-        app:icon="@drawable/rotate_left"
-        app:iconPadding="160dp"
-        app:iconSize="40dp"
-        app:iconTint="@color/icons"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="13dp"
-        tools:layout_editor_absoluteY="425dp" />
-
-    <Button
-        android:id="@+id/button4"
-        android:layout_width="385dp"
-        android:layout_height="66dp"
-        android:background="@drawable/rectangle_button"
-        android:text="30 min"
-        android:textColor="@color/fontcolor"
-        android:textColorLink="@color/white"
-        android:textSize="25sp"
-        android:theme="@style/WhiteButtonTheme"
-        app:icon="@drawable/watch_later"
-        app:iconPadding="200dp"
-        app:iconSize="40dp"
-        app:iconTint="@color/icons"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="13dp"
-        tools:layout_editor_absoluteY="332dp" />
-
-    <Button
-        android:id="@+id/button3"
-        android:layout_width="385dp"
-        android:layout_height="66dp"
-        android:background="@drawable/rectangle_button"
-        android:text="59 kcal"
-        android:textColor="@color/fontcolor"
-        android:textColorLink="@color/white"
-        android:textSize="25sp"
-        android:theme="@style/WhiteButtonTheme"
-        app:icon="@drawable/whatshot"
-        app:iconPadding="200dp"
-        app:iconSize="40dp"
-        app:iconTint="@color/icons"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="13dp"
-        tools:layout_editor_absoluteY="235dp" />
-
-    <Button
         android:id="@+id/button"
-        android:layout_width="385dp"
-        android:layout_height="66dp"
+        android:layout_width="375dp"
+        android:layout_height="67dp"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="21dp"
         android:background="@drawable/rectangle_button"
-        android:text="моё смарт-устройство"
+        android:text="@string/smart"
         android:textColor="@color/fontcolor"
-        android:textColorLink="@color/white"
         android:textSize="25sp"
-        android:theme="@style/WhiteButtonTheme"
+        android:theme="@style/WhiteButtonThemepushed"
         app:icon="@drawable/devices_other"
         app:iconPadding="5dp"
         app:iconSize="40dp"
         app:iconTint="@color/icons"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="13dp"
-        tools:layout_editor_absoluteY="43dp" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="TextSizeCheck,VisualLintButtonSize" />
+
 
     <Button
         android:id="@+id/button2"
-        android:layout_width="385dp"
-        android:layout_height="66dp"
+        android:layout_width="375dp"
+        android:layout_height="190px"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="21dp"
         android:background="@drawable/rectangle_button"
-        android:text="1.3 km"
+        android:text="@string/_1_3_km"
         android:textColor="@color/fontcolor"
         android:textColorLink="@color/white"
         android:textSize="25sp"
@@ -95,9 +50,204 @@
         app:iconPadding="200dp"
         app:iconSize="40dp"
         app:iconTint="@color/icons"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="13dp"
-        tools:layout_editor_absoluteY="144dp" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="0.552"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button"
+        tools:ignore="PxUsage,VisualLintButtonSize" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="375dp"
+        android:layout_height="190px"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="21dp"
+        android:background="@drawable/rectangle_button"
+        android:text="@string/_59_kcal"
+        android:textColor="@color/fontcolor"
+        android:textColorLink="@color/white"
+        android:textSize="25sp"
+        android:theme="@style/WhiteButtonTheme"
+        app:icon="@drawable/whatshot"
+        app:iconPadding="200dp"
+        app:iconSize="40dp"
+        app:iconTint="@color/icons"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="0.552"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button2"
+        tools:ignore="PxUsage,VisualLintButtonSize" />
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="375dp"
+        android:layout_height="190px"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="21dp"
+        android:background="@drawable/rectangle_button"
+        android:text="@string/_30_min"
+        android:textColor="@color/fontcolor"
+        android:textColorLink="@color/white"
+        android:textSize="25sp"
+        android:theme="@style/WhiteButtonTheme"
+        app:icon="@drawable/watch_later"
+        app:iconPadding="200dp"
+        app:iconSize="40dp"
+        app:iconTint="@color/icons"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="0.552"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button3"
+        tools:ignore="PxUsage,VisualLintButtonSize" />
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="375dp"
+        android:layout_height="190px"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="21dp"
+        android:background="@drawable/rectangle_button"
+        android:text="@string/_1583_steps"
+        android:textColor="@color/idontknowhat"
+        android:textColorLink="@color/white"
+        android:textSize="24sp"
+        android:theme="@style/WhiteButtonTheme"
+        app:icon="@drawable/rotate_left"
+        app:iconPadding="160dp"
+        app:iconSize="40dp"
+        app:iconTint="@color/icons"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="0.552"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button4"
+        tools:ignore="PxUsage,VisualLintButtonSize" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardWeight"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="21dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="#E6E6E6"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cardWeight2"
+        app:layout_constraintHeight_percent="0.22"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button5"
+        tools:ignore="VisualLintBounds">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgIcon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/network_check"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/icons" />
+
+            <TextView
+                android:id="@+id/txtValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_62_kg"
+                android:textColor="#000000"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/graphBackground"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rectangle_button"
+                android:backgroundTint="@color/white"
+                android:foreground="@drawable/scale_1200__1__1"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIcon" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardWeight2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="21dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="#E6E6E6"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.22"
+        app:layout_constraintStart_toEndOf="@+id/cardWeight"
+        app:layout_constraintTop_toBottomOf="@+id/button5"
+        tools:ignore="VisualLintBounds">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgIcon2"
+                android:layout_width="55dp"
+                android:layout_height="43dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/favorite"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/heart" />
+
+            <TextView
+                android:id="@+id/txtValue2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_82_bmp"
+                android:textColor="#000000"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/graphBackground2"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/rectangle_button"
+                android:backgroundTint="@color/white"
+                android:foreground="@drawable/_528474303176360636_1"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIcon2" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
-
