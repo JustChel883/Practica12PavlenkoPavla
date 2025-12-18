@@ -81,8 +81,9 @@
         android:id="@+id/button6"
         android:layout_width="373dp"
         android:layout_height="109dp"
+        android:layout_marginTop="36dp"
         android:background="@drawable/rectangle_button"
-        android:text="маршруты"
+        android:text="@string/ways"
         android:textColor="@color/fontbluecolor"
         android:textColorLink="@color/white"
         android:textSize="25sp"
@@ -91,17 +92,20 @@
         app:iconPadding="100dp"
         app:iconSize="80dp"
         app:iconTint="@color/icons"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHeight_percent="0.08"
-        tools:ignore="PxUsage,VisualLintButtonSize"
-        tools:layout_editor_absoluteX="18dp"
-        tools:layout_editor_absoluteY="484dp" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline"
+        tools:ignore="MissingConstraints,PxUsage,VisualLintButtonSize" />
 
     <Button
         android:id="@+id/button7"
         android:layout_width="373dp"
         android:layout_height="109dp"
+        android:layout_marginTop="44dp"
         android:background="@drawable/rectangle_button"
-        android:text="краткая информация"
+        android:drawableEnd="@drawable/keyboard_arrow_down"
+        android:text="@string/info"
         android:textColor="@color/fontbluecolor"
         android:textColorLink="@color/white"
         android:textSize="23sp"
@@ -110,9 +114,12 @@
         app:iconPadding="1dp"
         app:iconSize="80dp"
         app:iconTint="@color/icons"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView5"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHeight_percent="0.08"
-        tools:ignore="PxUsage,VisualLintButtonSize"
-        tools:layout_editor_absoluteX="16dp"
-        tools:layout_editor_absoluteY="632dp" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button6"
+        app:layout_constraintVertical_bias="0.142"
+        tools:ignore="MissingConstraints,PxUsage,VisualLintButtonSize" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
