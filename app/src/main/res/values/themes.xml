@@ -11,6 +11,12 @@
         <item name="colorAccent">@color/white</item>
     </style>
 
+    <style name="Buttonalt" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">@color/anotherforbuttons</item>
+        <item name="colorPrimaryDark">@color/anotherforbuttons</item>
+        <item name="colorAccent">@color/anotherforbuttons</item>
+    </style>
+
     <style name="WhiteButtonThemepushed" parent="Theme.AppCompat.Light">
         <item name="colorPrimary">@color/buttonpointed</item>
         <item name="colorPrimaryDark">@color/buttonpointed</item>
